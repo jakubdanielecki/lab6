@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News24PL</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" crossorigin src="/lab6/assets/index-C4R4kik_.js"></script>
+  <link rel="stylesheet" crossorigin href="/lab6/assets/index-D5pY0jE7.css">
+</head>
+
+<body class="bg-rose-950 text-gray-800 font-mono p-6 min-h-screen">
+
+  <div>
+    <h1 class="text-6xl font-bold italic text-center text-rose-50 mb-8">Najnowsze wpisy</h1>
+
+    <div id="articles-container" class="space-y-6 mb-12 flex flex-col items-center"></div>
+
+    <div
+      class="bg-rose-100 p-6 rounded-lg shadow-[0px_0px_15px_rgba(244,63,94,0.5)] hover:shadow-[0px_0px_30px_rgba(244,63,94,0.5)]">
+      <h2 class="text-4xl font-bold mb-4">Dodaj wpis na stronę</h2>
+      <form id="new-article" class="flex flex-col gap-4">
+        <div>
+          <label for="title" class="block font-semibold mb-1">Tytuł(wymagane)</label>
+          <input type="text" id="title" required class="w-full bg-rose-50 border border-gray-300 p-2 rounded">
+        </div>
+
+        <div>
+          <label for="subtitle" class="block font-semibold mb-1">Podtytuł(wymagane)</label>
+          <input type="text" id="subtitle" required class="w-full bg-rose-50 border border-gray-300 p-2 rounded">
+        </div>
+
+        <div>
+          <label for="author" class="block font-semibold mb-1">Autor(wymagane)</label>
+          <input type="text" id="author" required class="w-full bg-rose-50 border border-gray-300 p-2 rounded">
+        </div>
+
+        <div>
+          <label for="content" class="block font-semibold mb-1">Treść(wymagane)</label>
+          <textarea id="content" required rows="4"
+            class="w-full bg-rose-50 border border-gray-300 p-2 rounded"></textarea>
+        </div>
+
+        <button type="submit" class="bg-rose-500 text-white font-bold py-3 px-4 rounded hover:bg-rose-700">
+          Wyślij wpis
+        </button>
+      </form>
+    </div>
+  </div>
